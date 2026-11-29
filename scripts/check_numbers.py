@@ -68,7 +68,7 @@ def check() -> int:
     """Run numerical audit comparing LaTeX macros and Data artifacts."""
     root_dir = Path(__file__).resolve().parent.parent
     data_dir = root_dir / "plots" / "Data"
-    macro_file = root_dir / "paper" / "macros_data.tex"
+    macro_file = root_dir / "tables" / "macros_data.tex"
 
     print("Running numerical audit (check_numbers.py)...")
     macros = export_latex_macros(data_dir, macro_file)

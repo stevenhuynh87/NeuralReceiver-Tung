@@ -56,3 +56,7 @@ htmlcov/
 # IDE settings
 .vscode/
 .idea/
+
+# Papers, manuscripts and report documents (project repo only, no reports)
+paper/
+*.docx

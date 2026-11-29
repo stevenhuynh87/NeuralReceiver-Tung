@@ -8,7 +8,7 @@ def test_export_latex_macros():
     """Verify that export_latex_macros creates valid macro definitions."""
     root_dir = Path(__file__).resolve().parent.parent
     data_dir = root_dir / "plots" / "Data"
-    macro_file = root_dir / "paper" / "macros_data.tex"
+    macro_file = root_dir / "tables" / "macros_data.tex"
 
     macros = export_latex_macros(data_dir, macro_file)
     assert macro_file.is_file()
